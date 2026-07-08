@@ -3,37 +3,34 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>SolarSquare Support — Ask us anything</title>
-<meta name="description" content="A demo support chat assistant for SolarSquare rooftop solar customers." />
+<title>OnGrid Support — Ask us anything</title>
+<meta name="description" content="A demo support chat assistant for OnGrid verification & KYC customers." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
 <div class="sky">
   <div class="grid-overlay" aria-hidden="true"></div>
 </div>
-
 <main class="app">
-
   <header class="app-header">
     <div class="brand">
       <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path id="sun-arc-path" d="M6 40 A 26 26 0 0 1 58 40" stroke="#2E4057" stroke-width="1.5" fill="none" stroke-dasharray="2 4"/>
-        <circle id="sun-dot" cx="6" cy="40" r="4.5" fill="#F5A623"/>
-        <rect x="16" y="42" width="32" height="4" rx="1" fill="#1C2A3D" stroke="#2E4057" stroke-width="1"/>
-        <g id="roof-panels" stroke="#3E566F" stroke-width="1">
-          <rect x="18" y="46" width="6.2" height="6" fill="#16202E"/>
-          <rect x="25" y="46" width="6.2" height="6" fill="#16202E"/>
-          <rect x="32" y="46" width="6.2" height="6" fill="#16202E"/>
-          <rect x="39" y="46" width="6.2" height="6" fill="#16202E"/>
-        </g>
+        <!-- Trust shield: replaces the old solar sun+panels mark -->
+        <path id="trust-shield"
+              d="M32 5 L55 14 V31 C55 45 45 55 32 60 C19 55 9 45 9 31 V14 Z"
+              fill="#16202E" stroke="#3E566F" stroke-width="1.5"/>
+        <!-- Verification check -->
+        <path id="verify-check"
+              d="M21 32 L29 40 L44 23"
+              stroke="#F5A623" stroke-width="3.2" fill="none"
+              stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
       <div class="brand-text">
-        <span class="brand-name">SolarSquare</span>
-        <span class="brand-tag">Support Desk · Demo</span>
+        <span class="brand-name">OnGrid</span>
+        <span class="brand-tag">Verification Support · Demo</span>
       </div>
     </div>
     <div class="status-pill">
@@ -41,22 +38,18 @@
       Assistant online
     </div>
   </header>
-
   <section class="chat-shell">
-
     <div class="chat-window" id="chat-window" role="log" aria-live="polite">
       <!-- messages injected here -->
     </div>
-
     <div class="quick-replies" id="quick-replies" aria-label="Suggested topics">
       <!-- chips injected here -->
     </div>
-
     <form class="composer" id="composer" autocomplete="off">
       <input
         id="composer-input"
         type="text"
-        placeholder="Type your question — e.g. “my inverter shows a red light”"
+        placeholder="Type your question — e.g. “my Aadhaar verification is stuck”"
         aria-label="Type your question"
       />
       <button type="submit" id="composer-send" aria-label="Send message">
@@ -65,15 +58,11 @@
         </svg>
       </button>
     </form>
-
     <p class="disclaimer">
-      Demo assistant · answers are simulated from a fixed knowledge base, not a live SolarSquare system.
+      Demo assistant · answers are simulated from a fixed knowledge base, not a live OnGrid system.
     </p>
-
   </section>
-
 </main>
-
 <script src="script.js"></script>
 </body>
 </html>
